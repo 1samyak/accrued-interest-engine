@@ -1,0 +1,8 @@
+{
+  "previous_coupon": "2026-01-01",
+  "settlement": "2026-04-01",
+  "next_coupon": "2026-07-01",
+  "face": "1000",
+  "annual_coupon_rate": "0.06",
+  "day_count": "ACT/360"
+}
